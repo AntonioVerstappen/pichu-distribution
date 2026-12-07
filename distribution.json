@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "servers": [
     {
       "id": "Pichu-1.20.1",
       "name": "Pichu Survival",
       "description": "Servidor oficial de Pichu",
       "icon": "https://raw.githubusercontent.com/AntonioVerstappen/pichu-distribution/main/icon.png",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "address": "192.168.1.13:25566",
       "minecraftVersion": "1.20.1",
       "mainServer": true,
@@ -514,13 +514,13 @@
           }
         },
         {
-          "id": "com.pichu:appliedenergistics2-forge-15.4.10:1.0.0",
-          "name": "appliedenergistics2-forge-15.4.10",
+          "id": "com.pichu:appliedenergistics2-forge-15.4.12:1.0.0",
+          "name": "appliedenergistics2-forge-15.4.12",
           "type": "ForgeMod",
           "artifact": {
-            "size": 8495956,
-            "MD5": "69e47ebd80184d34176cebeb6233a234",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/appliedenergistics2-forge-15.4.10.jar"
+            "size": 8501298,
+            "MD5": "5883aefc479c0a8e5fd5530ba782c24a",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/appliedenergistics2-forge-15.4.12.jar"
           }
         },
         {
@@ -534,13 +534,13 @@
           }
         },
         {
-          "id": "com.pichu:artifacts-forge-9.5.19:1.0.0",
-          "name": "artifacts-forge-9.5.19",
+          "id": "com.pichu:artifacts-forge-9.5.20:1.0.0",
+          "name": "artifacts-forge-9.5.20",
           "type": "ForgeMod",
           "artifact": {
-            "size": 850974,
-            "MD5": "54a59ba2d659e97aaff43264dd63e9c3",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/artifacts-forge-9.5.19.jar"
+            "size": 850972,
+            "MD5": "e5bd4ab1e435d39a8bcbb284ffb69318",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/artifacts-forge-9.5.20.jar"
           }
         },
         {
@@ -651,16 +651,6 @@
             "size": 40125,
             "MD5": "e37854c44b1849b753afc4a205f31b46",
             "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/caelus-forge-3.2.0%2B1.20.1.jar"
-          }
-        },
-        {
-          "id": "com.pichu:car-forge-1.20.1-1.0.42:1.0.0",
-          "name": "car-forge-1.20.1-1.0.42",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2666112,
-            "MD5": "7459a9c343ea02e560fe22588924b4ec",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/car-forge-1.20.1-1.0.42.jar"
           }
         },
         {
@@ -794,13 +784,13 @@
           }
         },
         {
-          "id": "com.pichu:create_connected-1.2.3-mc1.20.1-all:1.0.0",
-          "name": "create_connected-1.2.3-mc1.20.1-all",
+          "id": "com.pichu:create_connected-1.2.4-mc1.20.1-all:1.0.0",
+          "name": "create_connected-1.2.4-mc1.20.1-all",
           "type": "ForgeMod",
           "artifact": {
-            "size": 6791072,
-            "MD5": "2f0ef6fcdf142102c0f2963361a94624",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_connected-1.2.3-mc1.20.1-all.jar"
+            "size": 6791083,
+            "MD5": "666ca4b8cd9119c0b81ef4c446f96dd1",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_connected-1.2.4-mc1.20.1-all.jar"
           }
         },
         {
@@ -834,13 +824,13 @@
           }
         },
         {
-          "id": "com.pichu:create_hypertube-0.6.0-FORGE:1.0.0",
-          "name": "create_hypertube-0.6.0-FORGE",
+          "id": "com.pichu:create_hypertube-0.6.1-FORGE:1.0.0",
+          "name": "create_hypertube-0.6.1-FORGE",
           "type": "ForgeMod",
           "artifact": {
-            "size": 545241,
-            "MD5": "8ec7cc2070fd69ec1497d62900bc118f",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_hypertube-0.6.0-FORGE.jar"
+            "size": 550212,
+            "MD5": "ab894907a9b191941373b83a8a18f37a",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_hypertube-0.6.1-FORGE.jar"
           }
         },
         {
@@ -944,13 +934,13 @@
           }
         },
         {
-          "id": "com.pichu:create_winery-2.0.2-forge-1.20.1:1.0.0",
-          "name": "create_winery-2.0.2-forge-1.20.1",
+          "id": "com.pichu:create_winery-2.0.3-forge-1.20.1:1.0.0",
+          "name": "create_winery-2.0.3-forge-1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 525085,
-            "MD5": "01cb60570719155745f7b224d0577679",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_winery-2.0.2-forge-1.20.1.jar"
+            "size": 527808,
+            "MD5": "377b938bc76c0d86fd7f6172279d4e61",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create_winery-2.0.3-forge-1.20.1.jar"
           }
         },
         {
@@ -994,13 +984,13 @@
           }
         },
         {
-          "id": "com.pichu:create-stuff-additions1.20.1_v2.1.2:1.0.0",
-          "name": "create-stuff-additions1.20.1_v2.1.2",
+          "id": "com.pichu:create-stuff-additions_forge-1.20.1_v2.1.5a:1.0.0",
+          "name": "create-stuff-additions_forge-1.20.1_v2.1.5a",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1358197,
-            "MD5": "b40b30ad0e6d7f51fd90afd5ebebedb8",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create-stuff-additions1.20.1_v2.1.2.jar"
+            "size": 1034419,
+            "MD5": "9b960fb50e4674aac7093020970c350f",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/create-stuff-additions_forge-1.20.1_v2.1.5a.jar"
           }
         },
         {
@@ -1084,33 +1074,33 @@
           }
         },
         {
-          "id": "com.pichu:createnuclear-1.20.1-2.0.0-forge:1.0.0",
-          "name": "createnuclear-1.20.1-2.0.0-forge",
+          "id": "com.pichu:createnuclear-1.20.1-2.0.2-forge:1.0.0",
+          "name": "createnuclear-1.20.1-2.0.2-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 9078948,
-            "MD5": "d92e1a76f3f835c22bced18d2c818934",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/createnuclear-1.20.1-2.0.0-forge.jar"
+            "size": 8618867,
+            "MD5": "e5f27f794c781e6374866a47aa10173c",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/createnuclear-1.20.1-2.0.2-forge.jar"
           }
         },
         {
-          "id": "com.pichu:createrailwaysnavigator-forge-1.20.1-beta-0.10.0-C6:1.0.0",
-          "name": "createrailwaysnavigator-forge-1.20.1-beta-0.10.0-C6",
+          "id": "com.pichu:createrailwaysnavigator-0.10.1-beta-mc1.20.1-C6-forge:1.0.0",
+          "name": "createrailwaysnavigator-0.10.1-beta-mc1.20.1-C6-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 4676758,
-            "MD5": "ee73e0cd513d74b45789c985f7ba2541",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/createrailwaysnavigator-forge-1.20.1-beta-0.10.0-C6.jar"
+            "size": 4674179,
+            "MD5": "01f438a8f04d34ffbdecfcc822465126",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/createrailwaysnavigator-0.10.1-beta-mc1.20.1-C6-forge.jar"
           }
         },
         {
-          "id": "com.pichu:CreativeCore_FORGE_v2.12.40_mc1.20.1:1.0.0",
-          "name": "CreativeCore_FORGE_v2.12.40_mc1.20.1",
+          "id": "com.pichu:CreativeCore_FORGE_v2.12.42_mc1.20.1:1.0.0",
+          "name": "CreativeCore_FORGE_v2.12.42_mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1144290,
-            "MD5": "bcbe086d262cc16313b34121939bb61f",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar"
+            "size": 1144767,
+            "MD5": "d710da2fa2ca49cc560a444de501b5e2",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
           }
         },
         {
@@ -1144,13 +1134,13 @@
           }
         },
         {
-          "id": "com.pichu:dragonlib-forge-1.20.1-beta-3.0.28:1.0.0",
-          "name": "dragonlib-forge-1.20.1-beta-3.0.28",
+          "id": "com.pichu:dragonlib-3.1.0-beta.2-mc1.20.1-forge:1.0.0",
+          "name": "dragonlib-3.1.0-beta.2-mc1.20.1-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2619695,
-            "MD5": "aed5e7d3bb1a08b35fa58e102fd10c9e",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/dragonlib-forge-1.20.1-beta-3.0.28.jar"
+            "size": 3454573,
+            "MD5": "c479c7a44c8c0e19fe9571b6f705b1e9",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/dragonlib-3.1.0-beta.2-mc1.20.1-forge.jar"
           }
         },
         {
@@ -1194,13 +1184,13 @@
           }
         },
         {
-          "id": "com.pichu:entityculling-forge-1.11.2-mc1.20.1:1.0.0",
-          "name": "entityculling-forge-1.11.2-mc1.20.1",
+          "id": "com.pichu:entityculling-forge-1.12.2-mc1.20.1:1.0.0",
+          "name": "entityculling-forge-1.12.2-mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1515048,
-            "MD5": "121c568a93361ba00193b8b7c0d9439a",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/entityculling-forge-1.11.2-mc1.20.1.jar"
+            "size": 1529393,
+            "MD5": "6045775eec1883af1cbf02fe98235ec4",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/entityculling-forge-1.12.2-mc1.20.1.jar"
           }
         },
         {
@@ -1274,13 +1264,13 @@
           }
         },
         {
-          "id": "com.pichu:fusion-1.3.15b-forge-mc1.20.1:1.0.0",
-          "name": "fusion-1.3.15b-forge-mc1.20.1",
+          "id": "com.pichu:fusion-1.3.17-forge-mc1.20.1:1.0.0",
+          "name": "fusion-1.3.17-forge-mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 972917,
-            "MD5": "29b5ee8e3ec64d333457a73e3591f9a7",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/fusion-1.3.15b-forge-mc1.20.1.jar"
+            "size": 1158543,
+            "MD5": "9abace76468c57e3e2eea2964018d8ca",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/fusion-1.3.17-forge-mc1.20.1.jar"
           }
         },
         {
@@ -1304,13 +1294,13 @@
           }
         },
         {
-          "id": "com.pichu:geckolib-forge-1.20.1-4.8.4:1.0.0",
-          "name": "geckolib-forge-1.20.1-4.8.4",
+          "id": "com.pichu:geckolib-forge-1.20.1-4.8.6:1.0.0",
+          "name": "geckolib-forge-1.20.1-4.8.6",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1038209,
-            "MD5": "83c73bcbf5778235569025ed968dc3ec",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/geckolib-forge-1.20.1-4.8.4.jar"
+            "size": 1045192,
+            "MD5": "877dcd3bb3e750f285385249690a3e91",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/geckolib-forge-1.20.1-4.8.6.jar"
           }
         },
         {
@@ -1344,13 +1334,13 @@
           }
         },
         {
-          "id": "com.pichu:guardvillagers-1.20.1-1.6.19:1.0.0",
-          "name": "guardvillagers-1.20.1-1.6.19",
+          "id": "com.pichu:guardvillagers-1.20.1-1.6.20:1.0.0",
+          "name": "guardvillagers-1.20.1-1.6.20",
           "type": "ForgeMod",
           "artifact": {
-            "size": 204767,
-            "MD5": "4d4bc126e59f91981627efacd54ba8c9",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/guardvillagers-1.20.1-1.6.19.jar"
+            "size": 204837,
+            "MD5": "31f19ed3c3a5c5272c15b191e06126b3",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/guardvillagers-1.20.1-1.6.20.jar"
           }
         },
         {
@@ -1444,23 +1434,23 @@
           }
         },
         {
-          "id": "com.pichu:jei-1.20.1-forge-15.56.0.205:1.0.0",
-          "name": "jei-1.20.1-forge-15.56.0.205",
+          "id": "com.pichu:jei-1.20.1-forge-15.75.0.244:1.0.0",
+          "name": "jei-1.20.1-forge-15.75.0.244",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1778129,
-            "MD5": "44bb8a6e9634ca96bfab19e515db3318",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/jei-1.20.1-forge-15.56.0.205.jar"
+            "size": 6629966,
+            "MD5": "7b1b10f8ab7f4a178d39c70c55b58a59",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/jei-1.20.1-forge-15.75.0.244.jar"
           }
         },
         {
-          "id": "com.pichu:journeymap-forge-1.20.1-6.0.6:1.0.0",
-          "name": "journeymap-forge-1.20.1-6.0.6",
+          "id": "com.pichu:journeymap-forge-1.20.1-6.0.8:1.0.0",
+          "name": "journeymap-forge-1.20.1-6.0.8",
           "type": "ForgeMod",
           "artifact": {
-            "size": 4349543,
-            "MD5": "45fdccf9e99d0ace71a23b930f3fbbaa",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/journeymap-forge-1.20.1-6.0.6.jar"
+            "size": 4360299,
+            "MD5": "615d02255d54687f2d5c42b06ba7d89e",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/journeymap-forge-1.20.1-6.0.8.jar"
           }
         },
         {
@@ -1484,13 +1474,13 @@
           }
         },
         {
-          "id": "com.pichu:kotlinforforge-4.12.0-all:1.0.0",
-          "name": "kotlinforforge-4.12.0-all",
+          "id": "com.pichu:kotlinforforge-4.13.0-all:1.0.0",
+          "name": "kotlinforforge-4.13.0-all",
           "type": "ForgeMod",
           "artifact": {
-            "size": 7442998,
-            "MD5": "d6a40dede74edbe646b34a1bafd53b4d",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/kotlinforforge-4.12.0-all.jar"
+            "size": 8131545,
+            "MD5": "e44f0dfa0c4e1249d6daf1887bdd87ed",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/kotlinforforge-4.13.0-all.jar"
           }
         },
         {
@@ -1504,13 +1494,13 @@
           }
         },
         {
-          "id": "com.pichu:lexiconfig-forge-1.4.21-epic:1.0.0",
-          "name": "lexiconfig-forge-1.4.21-epic",
+          "id": "com.pichu:lexiconfig-forge-1.4.22-epic:1.0.0",
+          "name": "lexiconfig-forge-1.4.22-epic",
           "type": "ForgeMod",
           "artifact": {
-            "size": 67140,
-            "MD5": "6553c668d5e95036c6635443e623f8f8",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/lexiconfig-forge-1.4.21-epic.jar"
+            "size": 67141,
+            "MD5": "e2db2b6fc6cca72a6977423dea34ba80",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/lexiconfig-forge-1.4.22-epic.jar"
           }
         },
         {
@@ -1604,6 +1594,16 @@
           }
         },
         {
+          "id": "com.pichu:meteor_shower-0.0.4.2:1.0.0",
+          "name": "meteor_shower-0.0.4.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 252389,
+            "MD5": "276986c950f053849f2a2fb1469b88cd",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/meteor_shower-0.0.4.2.jar"
+          }
+        },
+        {
           "id": "com.pichu:mexicans_delight-1.3.0-forge-1.20.1:1.0.0",
           "name": "mexicans_delight-1.3.0-forge-1.20.1",
           "type": "ForgeMod",
@@ -1614,13 +1614,23 @@
           }
         },
         {
-          "id": "com.pichu:modernfix-forge-5.27.83-mc1.20.1:1.0.0",
-          "name": "modernfix-forge-5.27.83+mc1.20.1",
+          "id": "com.pichu:mezz_config-1.20.1-forge-0.7.1:1.0.0",
+          "name": "mezz_config-1.20.1-forge-0.7.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1003230,
-            "MD5": "4222bb91833300504e3c0773aae1d999",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/modernfix-forge-5.27.83%2Bmc1.20.1.jar"
+            "size": 387068,
+            "MD5": "89d8d8f4b587c5a64cd9d2f5fab0dddd",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/mezz_config-1.20.1-forge-0.7.1.jar"
+          }
+        },
+        {
+          "id": "com.pichu:modernfix-forge-5.28.9-mc1.20.1:1.0.0",
+          "name": "modernfix-forge-5.28.9-mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1045690,
+            "MD5": "c46ac369764c1b0b09d3602f64dae20b",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/modernfix-forge-5.28.9-mc1.20.1.jar"
           }
         },
         {
@@ -1634,13 +1644,13 @@
           }
         },
         {
-          "id": "com.pichu:moonlight-1.20-2.16.35-forge:1.0.0",
-          "name": "moonlight-1.20-2.16.35-forge",
+          "id": "com.pichu:moonlight-1.20-2.16.39-forge:1.0.0",
+          "name": "moonlight-1.20-2.16.39-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1425229,
-            "MD5": "e679bad3fe734d0ef14104487ffaddb3",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/moonlight-1.20-2.16.35-forge.jar"
+            "size": 1423451,
+            "MD5": "c80b924d3430e6dd61371ff5ac17f312",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/moonlight-1.20-2.16.39-forge.jar"
           }
         },
         {
@@ -1694,6 +1704,16 @@
           }
         },
         {
+          "id": "com.pichu:OctoLib-FORGE-0.5.0.2-1.20.1:1.0.0",
+          "name": "OctoLib-FORGE-0.5.0.2-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 425388,
+            "MD5": "4bc1ff4b1fbb8e29737534a1675fdf6b",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/OctoLib-FORGE-0.5.0.2-1.20.1.jar"
+          }
+        },
+        {
           "id": "com.pichu:oculus-flywheel-compat-Forge-2.0.3:1.0.0",
           "name": "oculus-flywheel-compat-Forge-2.0.3",
           "type": "ForgeMod",
@@ -1711,6 +1731,16 @@
             "size": 2851119,
             "MD5": "1dd891634ac21591b5a692471f112572",
             "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/oculus-mc1.20.1-1.8.0.jar"
+          }
+        },
+        {
+          "id": "com.pichu:OpenDataCenter-1.20.1-0.8.2.8-alpha:1.0.0",
+          "name": "OpenDataCenter-1.20.1-0.8.2.8-alpha",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2047469,
+            "MD5": "9c65c1c19b4cb9b69b8652fc3cedb8b6",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/OpenDataCenter-1.20.1-0.8.2.8-alpha.jar"
           }
         },
         {
@@ -1794,13 +1824,13 @@
           }
         },
         {
-          "id": "com.pichu:PuzzlesLib-v8.1.33-1.20.1-Forge:1.0.0",
-          "name": "PuzzlesLib-v8.1.33-1.20.1-Forge",
+          "id": "com.pichu:PuzzlesLib-v8.1.36-1.20.1-Forge:1.0.0",
+          "name": "PuzzlesLib-v8.1.36-1.20.1-Forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1342987,
-            "MD5": "19f23e3040eaadc7c30ae38f5a3dec68",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar"
+            "size": 1790007,
+            "MD5": "1f4c3135bc702e4c6e7e9b8ec2611ee7",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
           }
         },
         {
@@ -1844,6 +1874,26 @@
           }
         },
         {
+          "id": "com.pichu:relics-1.20.1-0.8.0.13:1.0.0",
+          "name": "relics-1.20.1-0.8.0.13",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1521089,
+            "MD5": "8e8a8beb1ac0776448dfbcec179734a1",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/relics-1.20.1-0.8.0.13.jar"
+          }
+        },
+        {
+          "id": "com.pichu:RenderScale-forge-1.20.1-1.0:1.0.0",
+          "name": "RenderScale-forge-1.20.1-1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 82692,
+            "MD5": "687c1f74c6ff90bab26c8c01f0dba2d5",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/RenderScale-forge-1.20.1-1.0.jar"
+          }
+        },
+        {
           "id": "com.pichu:resourcefulconfig-forge-1.20.1-2.1.3:1.0.0",
           "name": "resourcefulconfig-forge-1.20.1-2.1.3",
           "type": "ForgeMod",
@@ -1884,23 +1934,23 @@
           }
         },
         {
-          "id": "com.pichu:simpleradio-forge-1.20.1-4.5.7.9:1.0.0",
-          "name": "simpleradio-forge-1.20.1-4.5.7.9",
+          "id": "com.pichu:simpleradio-forge-1.20.1-4.6.7.10:1.0.0",
+          "name": "simpleradio-forge-1.20.1-4.6.7.10",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1206013,
-            "MD5": "80b1036baf2abd1a4ecfd856469cf77a",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/simpleradio-forge-1.20.1-4.5.7.9.jar"
+            "size": 1245575,
+            "MD5": "27774d0a779c585ca612d13ed358dd7e",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/simpleradio-forge-1.20.1-4.6.7.10.jar"
           }
         },
         {
-          "id": "com.pichu:skinrestorer-2.11.0-1.20-forge:1.0.0",
-          "name": "skinrestorer-2.11.0+1.20-forge",
+          "id": "com.pichu:skinrestorer-2.11.1-1.20-forge:1.0.0",
+          "name": "skinrestorer-2.11.1-1.20-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 287044,
-            "MD5": "12065c995eba7859e649f26898891e77",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/skinrestorer-2.11.0%2B1.20-forge.jar"
+            "size": 287857,
+            "MD5": "1b88b50c9ce84f89645a3d479bc25af2",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/skinrestorer-2.11.1-1.20-forge.jar"
           }
         },
         {
@@ -1914,53 +1964,53 @@
           }
         },
         {
-          "id": "com.pichu:sophisticatedbackpacks-1.20.1-3.26.3.2157:1.0.0",
-          "name": "sophisticatedbackpacks-1.20.1-3.26.3.2157",
+          "id": "com.pichu:sophisticatedbackpacks-1.20.1-3.26.24.2275:1.0.0",
+          "name": "sophisticatedbackpacks-1.20.1-3.26.24.2275",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1223451,
-            "MD5": "af7addfe0567cd18ac11e6129a91f7bc",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedbackpacks-1.20.1-3.26.3.2157.jar"
+            "size": 1350435,
+            "MD5": "5e773059ef13307fd6816eef3df680e8",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar"
           }
         },
         {
-          "id": "com.pichu:sophisticatedbackpackscreateintegration-1.20.1-0.1.10.167:1.0.0",
-          "name": "sophisticatedbackpackscreateintegration-1.20.1-0.1.10.167",
+          "id": "com.pichu:sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193:1.0.0",
+          "name": "sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193",
           "type": "ForgeMod",
           "artifact": {
-            "size": 98079,
-            "MD5": "09f29dc45d1583fdd1165ddd3ffc1b62",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedbackpackscreateintegration-1.20.1-0.1.10.167.jar"
+            "size": 97694,
+            "MD5": "478125cde91dacb1b67487804c01e293",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193.jar"
           }
         },
         {
-          "id": "com.pichu:sophisticatedcore-1.20.1-1.5.1.2335:1.0.0",
-          "name": "sophisticatedcore-1.20.1-1.5.1.2335",
+          "id": "com.pichu:sophisticatedcore-1.20.1-1.5.44.2519:1.0.0",
+          "name": "sophisticatedcore-1.20.1-1.5.44.2519",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1734797,
-            "MD5": "c7545991854e04e6568c5173810a2564",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedcore-1.20.1-1.5.1.2335.jar"
+            "size": 1810715,
+            "MD5": "78c0bbf598431c70c1b9ede0d67c51af",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedcore-1.20.1-1.5.44.2519.jar"
           }
         },
         {
-          "id": "com.pichu:sophisticatedstorage-1.20.1-1.4.86.2131:1.0.0",
-          "name": "sophisticatedstorage-1.20.1-1.4.86.2131",
+          "id": "com.pichu:sophisticatedstorage-1.20.1-1.5.28.2262:1.0.0",
+          "name": "sophisticatedstorage-1.20.1-1.5.28.2262",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1867685,
-            "MD5": "0f7f4546d8c23019a1852b1494d16910",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedstorage-1.20.1-1.4.86.2131.jar"
+            "size": 2124594,
+            "MD5": "fb0f962a3f10b29bebeac8af95fb6711",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedstorage-1.20.1-1.5.28.2262.jar"
           }
         },
         {
-          "id": "com.pichu:sophisticatedstoragecreateintegration-1.20.1-0.1.24.221:1.0.0",
-          "name": "sophisticatedstoragecreateintegration-1.20.1-0.1.24.221",
+          "id": "com.pichu:sophisticatedstoragecreateintegration-1.20.1-0.1.29.261:1.0.0",
+          "name": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261",
           "type": "ForgeMod",
           "artifact": {
-            "size": 129818,
-            "MD5": "fb0b4478faaae5dd11466230f35842a1",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedstoragecreateintegration-1.20.1-0.1.24.221.jar"
+            "size": 177317,
+            "MD5": "7c7a91bc82e3b975c0a88f1bd4f00298",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar"
           }
         },
         {
@@ -1974,13 +2024,13 @@
           }
         },
         {
-          "id": "com.pichu:Steam_Rails-1.7.3-forge-mc1.20.1:1.0.0",
-          "name": "Steam_Rails-1.7.3+forge-mc1.20.1",
+          "id": "com.pichu:Steam_Rails-1.7.4-forge-mc1.20.1:1.0.0",
+          "name": "Steam_Rails-1.7.4-forge-mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 17042037,
-            "MD5": "d7ea85c0106f481b8d2e30189e3565a8",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/Steam_Rails-1.7.3%2Bforge-mc1.20.1.jar"
+            "size": 17058058,
+            "MD5": "9c81fe83bc6c5a6205895e7d30892f3f",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/Steam_Rails-1.7.4-forge-mc1.20.1.jar"
           }
         },
         {
@@ -1994,33 +2044,33 @@
           }
         },
         {
-          "id": "com.pichu:supermartijn642corelib-1.1.24b-forge-mc1.20.1:1.0.0",
-          "name": "supermartijn642corelib-1.1.24b-forge-mc1.20.1",
+          "id": "com.pichu:supermartijn642corelib-1.1.27-forge-mc1.20.1:1.0.0",
+          "name": "supermartijn642corelib-1.1.27-forge-mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 559482,
-            "MD5": "01a8afd7bb65b8dfa4791532586cadff",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/supermartijn642corelib-1.1.24b-forge-mc1.20.1.jar"
+            "size": 783485,
+            "MD5": "d6a9efd48ed276248c61d83f30b235c8",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
           }
         },
         {
-          "id": "com.pichu:supplementaries-1.20-3.1.43-forge:1.0.0",
-          "name": "supplementaries-1.20-3.1.43-forge",
+          "id": "com.pichu:supplementaries-1.20-3.1.45-forge:1.0.0",
+          "name": "supplementaries-1.20-3.1.45-forge",
           "type": "ForgeMod",
           "artifact": {
-            "size": 13667742,
-            "MD5": "31e94bb39e718edf97d49d8c67ac941a",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/supplementaries-1.20-3.1.43-forge.jar"
+            "size": 13687393,
+            "MD5": "b54a658b9dad878fe8b3f8305d7a1f50",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/supplementaries-1.20-3.1.45-forge.jar"
           }
         },
         {
-          "id": "com.pichu:tacz-1.20.1-1.1.8-hotfix:1.0.0",
-          "name": "tacz-1.20.1-1.1.8-hotfix",
+          "id": "com.pichu:tacz-forge-1.20.1-1.2.0-hotfix2:1.0.0",
+          "name": "tacz-forge-1.20.1-1.2.0-hotfix2",
           "type": "ForgeMod",
           "artifact": {
-            "size": 57465167,
-            "MD5": "65e19238d5669d1a74305ba7e49408f7",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/tacz-1.20.1-1.1.8-hotfix.jar"
+            "size": 68743903,
+            "MD5": "8b7de98cc70a83baa25220f853434ae0",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/tacz-forge-1.20.1-1.2.0-hotfix2.jar"
           }
         },
         {
@@ -2034,13 +2084,13 @@
           }
         },
         {
-          "id": "com.pichu:tombstone-1.20.1-9.1.4:1.0.0",
-          "name": "tombstone-1.20.1-9.1.4",
+          "id": "com.pichu:tombstone-1.20.1-9.1.5:1.0.0",
+          "name": "tombstone-1.20.1-9.1.5",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2565441,
-            "MD5": "8f7612a352c3b13c16dff47ddc0f522d",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/tombstone-1.20.1-9.1.4.jar"
+            "size": 2560746,
+            "MD5": "6d310fcc7923e33f2410f47c7050f018",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/tombstone-1.20.1-9.1.5.jar"
           }
         },
         {
@@ -2111,6 +2161,36 @@
             "size": 185771,
             "MD5": "2d6534803574d17133a9f1a2aa2a91a4",
             "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/walljump-1.20.1-1.3.8-forge.jar"
+          }
+        },
+        {
+          "id": "com.pichu:waterframes-FORGE-mc1.20.1-v2.1.22:1.0.0",
+          "name": "waterframes-FORGE-mc1.20.1-v2.1.22",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 255481,
+            "MD5": "595a2467900abcdf00b3059c56fc0d0f",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/waterframes-FORGE-mc1.20.1-v2.1.22.jar"
+          }
+        },
+        {
+          "id": "com.pichu:watermedia-2.1.34:1.0.0",
+          "name": "watermedia-2.1.34",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 37857681,
+            "MD5": "ff45726b6e83011d42aaa8e01851982f",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/watermedia-2.1.34.jar"
+          }
+        },
+        {
+          "id": "com.pichu:watervision-FG-mc1.20.1-v0.1.0-alpha:1.0.0",
+          "name": "watervision-FG-mc1.20.1-v0.1.0-alpha",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 82079,
+            "MD5": "c934bcbabeb242ce7da79e3f16d1406c",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/watervision-FG-mc1.20.1-v0.1.0-alpha.jar"
           }
         },
         {
