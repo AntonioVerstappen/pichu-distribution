@@ -1,12 +1,12 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "servers": [
     {
       "id": "Pichu-1.20.1",
       "name": "Pichu Survival",
       "description": "Servidor oficial de Pichu",
       "icon": "https://raw.githubusercontent.com/AntonioVerstappen/pichu-distribution/main/icon.png",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "address": "192.168.1.13:25566",
       "minecraftVersion": "1.20.1",
       "mainServer": true,
@@ -1738,8 +1738,8 @@
           "name": "OpenDataCenter-1.20.1-0.8.2.8-alpha",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2047469,
-            "MD5": "9c65c1c19b4cb9b69b8652fc3cedb8b6",
+            "size": 2207397,
+            "MD5": "b004cc6eca7fb3e7050e05edc12e091e",
             "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/OpenDataCenter-1.20.1-0.8.2.8-alpha.jar"
           }
         },
