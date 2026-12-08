@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "servers": [
     {
       "id": "Pichu-1.20.1",
       "name": "Pichu Survival",
       "description": "Servidor oficial de Pichu",
       "icon": "https://raw.githubusercontent.com/AntonioVerstappen/pichu-distribution/main/icon.png",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "address": "192.168.1.13:25566",
       "minecraftVersion": "1.20.1",
       "mainServer": true,
@@ -2184,13 +2184,13 @@
           }
         },
         {
-          "id": "com.pichu:watermedia-2.1.34:1.0.0",
-          "name": "watermedia-2.1.34",
+          "id": "com.pichu:watermedia-2.1.37:1.0.0",
+          "name": "watermedia-2.1.37",
           "type": "ForgeMod",
           "artifact": {
-            "size": 37857681,
-            "MD5": "ff45726b6e83011d42aaa8e01851982f",
-            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/watermedia-2.1.34.jar"
+            "size": 37046674,
+            "MD5": "4a09ad3ea22ad258802605b8aa929bbd",
+            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/watermedia-2.1.37.jar"
           }
         },
         {
