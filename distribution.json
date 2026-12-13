@@ -1765,8 +1765,8 @@
                                             "name":  "OpenDataCenter-1.20.1-0.8.2.8-alpha",
                                             "type":  "ForgeMod",
                                             "artifact":  {
-                                                             "size":  2284208,
-                                                             "MD5":  "156909e0df160d922a2ef3dc0907a437",
+                                                             "size":  2461008,
+                                                             "MD5":  "94ef49eb92d0ace448cebd09f0e8f796",
                                                              "url":  "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/OpenDataCenter-1.20.1-0.8.2.8-alpha.jar"
                                                          }
                                         },
@@ -2279,6 +2279,36 @@
                                                              "MD5":  "98b72e20dacbdb4da4bd187f56ed4012",
                                                              "url":  "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/Zeta-1.0-31.jar"
                                                          }
+                                        },
+                                    {
+                                          "id": "com.pichu:irons_lib-1.20.1-2.4.0:1.0.0",
+                                          "name": "irons_lib-1.20.1-2.4.0",
+                                          "type": "ForgeMod",
+                                          "artifact": {
+                                            "size": 1152936,
+                                            "MD5": "07948869e2ec79932dfc7556037606dd",
+                                            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/irons_lib-1.20.1-2.4.0.jar"
+                                          }
+                                        },
+                                    {
+                                          "id": "com.pichu:irons_spellbooks-1.20.1-3.16.4:1.0.0",
+                                          "name": "irons_spellbooks-1.20.1-3.16.4",
+                                          "type": "ForgeMod",
+                                          "artifact": {
+                                            "size": 15553271,
+                                            "MD5": "8eae33d94c982a0ed791c89ccc61c2fa",
+                                            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/irons_spellbooks-1.20.1-3.16.4.jar"
+                                          }
+                                        },
+                                    {
+                                          "id": "com.pichu:TPA-forge-1.20.1-2.1.1:1.0.0",
+                                          "name": "TPA-forge-1.20.1-2.1.1",
+                                          "type": "ForgeMod",
+                                          "artifact": {
+                                            "size": 41776,
+                                            "MD5": "b4607dbd4d4fb0a182176fc6babd42c1",
+                                            "url": "https://media.githubusercontent.com/media/AntonioVerstappen/pichu-distribution/main/mods/TPA-forge-1.20.1-2.1.1.jar"
+                                          }
                                         }
                                     ]
                     }
